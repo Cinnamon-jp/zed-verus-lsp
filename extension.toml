@@ -1,0 +1,12 @@
+id = "verus-lsp"
+name = "Verus LSP"
+description = "Verus language server (verus-analyzer) support for Zed"
+version = "0.1.0"
+schema_version = 1
+authors = ["Cinnamon-jp"]
+repository = "https://github.com/Cinnamon-jp/zed-verus-lsp"
+
+[language_servers.verus-analyzer]
+name = "verus-analyzer"
+languages = ["Rust"]
+opt_in_languages = ["Rust"]
